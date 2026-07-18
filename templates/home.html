@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<div class="text-center p-5 bg-light rounded shadow">
+
+    <h1 class="display-4 fw-bold text-primary">
+        Welcome to DriveEase Auto
+    </h1>
+
+    <p class="lead mt-3">
+        Your One-Stop Solution for Mechanic Services, Parking Reservations,
+        and Automobile Product Shopping.
+    </p>
+
+    <a href="{% url 'about' %}" class="btn btn-primary btn-lg mt-3">
+        Learn More
+    </a>
+
+</div>
+
+<!-- Features -->
+<div class="row mt-5">
+
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h3>🔧</h3>
+                <h4>Mechanic Service</h4>
+                <p>
+                    Book trusted mechanics and track your service requests easily.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h3>🅿️</h3>
+                <h4>Parking Reservation</h4>
+                <p>
+                    Check parking availability and reserve your slot online.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                <h3>🛒</h3>
+                <h4>Auto Products</h4>
+                <p>
+                    Browse and purchase quality automobile accessories and products.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
